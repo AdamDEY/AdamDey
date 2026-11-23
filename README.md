@@ -5,7 +5,7 @@ I build cross-platform mobile apps and the web and backend tooling around them. 
 
 ## 🚀 What I've been working on
 
-- 📱 **FairFleet GmbH** (Jul 2024 – present): Flutter apps for drone pilots and field teams, an ML Kit barcode scanner that processed 500,000+ PV panels, and a full-stack virtual tour platform (Angular, Go).
+- 📱 **FairFleet GmbH** (Jul 2024 – Oct 2026): Flutter apps for drone pilots and field teams, an ML Kit barcode scanner that processed 500,000+ PV panels, and a full-stack virtual tour platform (Angular, Go).
 - ⚛️ **MACADAM** (2026): React Native features for an app serving ~15M users across Europe and America.
 - 🎓 Engineering degree in Computer Networks and Telecommunication, **INSAT** (2025).
 
