@@ -12,7 +12,7 @@ I build cross-platform mobile apps and the web and backend tooling around them. 
 ## 🛠️ Tech stack
 
 - **Mobile:** React Native, Flutter, native SDK integration (Android)
-- **Web & backend:** React.js, Angular, NestJS, Node.js, Go, Firebase
+- **Web & backend:** React.js, Angular, NestJS, Node.js, Go, Firebase, Supabase
 - **Languages:** TypeScript / JavaScript, Dart, Java / Kotlin, C / C++, Python
 - **Practices:** Agile, code review, prototyping and wireframing (Figma)
 
